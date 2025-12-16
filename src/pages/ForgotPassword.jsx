@@ -18,7 +18,7 @@ export default function ForgotPassword() {
   };
 
   return (
-    <div className="container mt-5 card  mx-auto w-50 shadow p-3">
+    <div className="container mt-5 card  mx-auto lg-w-50 xl-w-25   shadow-lg p-3">
       <h2>Reset Password</h2>
       <form onSubmit={handleSubmit}>
         <input className="form-control mb-2" placeholder="Email"
@@ -27,10 +27,10 @@ export default function ForgotPassword() {
         <input className="form-control mb-2" placeholder="New Password"
           onChange={(e) => setNewPass(e.target.value)} />
 
-       <div className="d-flex gap-2">
-         <button className="btn btn-primary col-sm-w-100 col-lg-w-100 col-6">Update Password</button>
-        <button className="btn btn-dark  col-lg-w-100 col-6"><Link to="/" className="text-decoration-none fw-bold text-success ms-2">BACK TO LOGIN PAGE</Link></button>
-       </div>
+        <div className="d-md-flex  gap-2">
+          <button className="btn  btn-primary d-block w-100 col-md-w-50 ">Update Password</button>
+          <button  className="btn  btn-outline-secondary d-block w-100 mt-2 mt-md-0"><Link to="/" className="text-decoration-none fw-bold text-black ">BACK TO LOGIN </Link></button>
+        </div>
       </form>
     </div>
   );
